@@ -71,6 +71,13 @@
   "work": "3p"
  },
  {
+  "date": "2026-07",
+  "title": "Evolving LLM fine-tuning hyperparameters with AlphaEvolve on Google Cloud",
+  "url": "https://discuss.google.dev/t/evolving-llm-fine-tuning-hyperparameters-with-alphaevolve-on-google-cloud/379334",
+  "source": "Google Developer forums",
+  "tag": "science"
+ },
+ {
   "date": "2025-12",
   "title": "USE or BUILD",
   "url": "https://inardini.substack.com/p/use-or-build",
@@ -78,10 +85,80 @@
   "tag": "other"
  },
  {
+  "date": "2025-12",
+  "title": "Where is the MCP server? Deploy your agent with Cloud API Registry on Vertex AI Agent Engine",
+  "url": "https://discuss.google.dev/t/where-is-the-mcp-server-deploy-your-agent-with-cloud-api-registry-on-vertex-ai-agent-engine/298130",
+  "source": "Google Developer forums",
+  "tag": "agents"
+ },
+ {
   "date": "2025-11",
   "title": "Agent Factory Recap: Cracking Open an Open Model",
   "url": "https://cloud.google.com/blog/topics/developers-practitioners/agent-factory-recap-cracking-open-an-open-model",
   "source": "Google Cloud Blog",
+  "tag": "other"
+ },
+ {
+  "date": "2025-11",
+  "title": "Deploying Agents with Inline Source on Vertex AI Agent Engine",
+  "url": "https://discuss.google.dev/t/deploying-agents-with-inline-source-on-vertex-ai-agent-engine/288935",
+  "source": "Google Developer forums",
+  "tag": "agents"
+ },
+ {
+  "date": "2025-10",
+  "title": "Choosing the right format for your AI model: A comprehensive guide to AI inference formats",
+  "url": "https://discuss.google.dev/t/choosing-the-right-format-for-your-ai-model-a-comprehensive-guide-to-ai-inference-formats/276691",
+  "source": "Google Developer forums",
+  "tag": "other"
+ },
+ {
+  "date": "2025-09",
+  "title": "Introducing Code Execution: The code sandbox for your agents on Vertex AI Agent Engine",
+  "url": "https://discuss.google.dev/t/introducing-code-execution-the-code-sandbox-for-your-agents-on-vertex-ai-agent-engine/264336",
+  "source": "Google Developer forums",
+  "tag": "agents"
+ },
+ {
+  "date": "2025-09",
+  "title": "Building Bridges: Deploy agents with A2A on Vertex AI Agent Engine",
+  "url": "https://discuss.google.dev/t/building-bridges-deploy-agents-with-a2a-on-vertex-ai-agent-engine/264044",
+  "source": "Google Developer forums",
+  "tag": "agents"
+ },
+ {
+  "date": "2025-09",
+  "title": "Deploy bidirectional streaming agents with Vertex AI Agent Engine and Live API",
+  "url": "https://discuss.google.dev/t/deploy-bidirectional-streaming-agents-with-vertex-ai-agent-engine-and-live-api/266087",
+  "source": "Google Developer forums",
+  "tag": "agents"
+ },
+ {
+  "date": "2025-08",
+  "title": "Simplify Open Models’ Deployment on Vertex AI with Import Custom Model Weights",
+  "url": "https://discuss.google.dev/t/simplify-open-models-deployment-on-vertex-ai-with-import-custom-model-weights/251785",
+  "source": "Google Developer forums",
+  "tag": "other"
+ },
+ {
+  "date": "2025-08",
+  "title": "Deploying ADK agents with MCP on Vertex AI Agent Engine using custom installation scripts",
+  "url": "https://discuss.google.dev/t/deploying-adk-agents-with-mcp-on-vertex-ai-agent-engine-using-custom-installation-scripts/250649",
+  "source": "Google Developer forums",
+  "tag": "agents"
+ },
+ {
+  "date": "2025-08",
+  "title": "From research to production: A first look at OSS managed tuning on Vertex AI",
+  "url": "https://discuss.google.dev/t/from-research-to-production-a-first-look-at-oss-managed-tuning-on-vertex-ai/258166",
+  "source": "Google Developer forums",
+  "tag": "other"
+ },
+ {
+  "date": "2025-08",
+  "title": "Vertex AI Prompt Optimizer: New algorithm & SDK for the general availability",
+  "url": "https://discuss.google.dev/t/vertex-ai-prompt-optimizer-new-algorithm-sdk-for-the-general-availability/253359",
+  "source": "Google Developer forums",
   "tag": "other"
  },
  {
@@ -113,6 +190,27 @@
   "tag": "other"
  },
  {
+  "date": "2025-06",
+  "title": "A developer’s guide for building with Anthropic’s Claude 4 models on Vertex AI",
+  "url": "https://discuss.google.dev/t/a-developers-guide-for-building-with-anthropic-s-claude-4-models-on-vertex-ai/191912",
+  "source": "Google Developer forums",
+  "tag": "3p"
+ },
+ {
+  "date": "2025-06",
+  "title": "Optimizing LLMs serving with the new NVIDIA TensorRT-LLM container on Vertex AI",
+  "url": "https://discuss.google.dev/t/optimizing-llms-serving-with-the-new-nvidia-tensorrt-llm-container-on-vertex-ai/192718",
+  "source": "Google Developer forums",
+  "tag": "other"
+ },
+ {
+  "date": "2025-06",
+  "title": "Introducing DeepSeek R1 Model-as-a-service on Vertex AI Model Garden",
+  "url": "https://discuss.google.dev/t/introducing-deepseek-r1-model-as-a-service-on-vertex-ai-model-garden/191889",
+  "source": "Google Developer forums",
+  "tag": "3p"
+ },
+ {
   "date": "2025-05",
   "title": "Announcing new Vertex AI Prediction Dedicated Endpoints",
   "url": "https://cloud.google.com/blog/products/ai-machine-learning/reliable-ai-with-vertex-ai-prediction-dedicated-endpoints",
@@ -128,6 +226,13 @@
   "work": "3p"
  },
  {
+  "date": "2025-04",
+  "title": "Introducing Llama 4 on Vertex AI",
+  "url": "https://discuss.google.dev/t/introducing-llama-4-on-vertex-ai/186013",
+  "source": "Google Developer forums",
+  "tag": "3p"
+ },
+ {
   "date": "2025-03",
   "title": "Introducing the new Vertex AI Model Garden CLI and SDK",
   "url": "https://medium.com/google-cloud/introducing-the-new-vertex-ai-model-garden-cli-and-sdk-4ce70a45e44e",
@@ -140,6 +245,13 @@
   "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-gemma-3-on-vertex-ai",
   "source": "Google Cloud Blog",
   "tag": "other"
+ },
+ {
+  "date": "2025-02",
+  "title": "From “smol” to scaled: Deploying Hugging Face’s agent on Vertex AI",
+  "url": "https://discuss.google.dev/t/from-smol-to-scaled-deploying-hugging-face-s-agent-on-vertex-ai/181268",
+  "source": "Google Developer forums",
+  "tag": "agents"
  },
  {
   "date": "2025-01",
@@ -184,6 +296,13 @@
   "tag": "other"
  },
  {
+  "date": "2024-11",
+  "title": "Open Models on Vertex AI with Hugging Face: let’s get started!",
+  "url": "https://discuss.google.dev/t/open-models-on-vertex-ai-with-hugging-face-let-s-get-started/171944",
+  "source": "Google Developer forums",
+  "tag": "other"
+ },
+ {
   "date": "2024-10",
   "title": "A tour of Vertex AI Model Garden",
   "url": "https://medium.com/google-cloud/a-tour-of-vertex-ai-model-garden-75c6537eba9e",
@@ -210,6 +329,13 @@
   "url": "https://medium.com/google-cloud/vqa-3-can-i-optimize-my-prompt-using-a-custom-metric-e3ca1e6da123",
   "source": "Medium",
   "tag": "other"
+ },
+ {
+  "date": "2024-10",
+  "title": "3 ways to use the new Multimodal Llama 3.2 on Vertex AI",
+  "url": "https://discuss.google.dev/t/3-ways-to-use-the-new-multimodal-llama-3-2-on-vertex-ai/168709",
+  "source": "Google Developer forums",
+  "tag": "3p"
  },
  {
   "date": "2024-09",

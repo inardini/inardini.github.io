@@ -221,7 +221,7 @@ def main():
     # Writing: current year first, older posts in the archive (same layout as Talks).
     page("writing.html", "Writing · Ivan Nardini", "Posts by Ivan Nardini.", f"""
   <h1>Writing</h1>
-  <p>Posts on the Google Developers Blog, the Google Cloud Blog, <a href="https://medium.com/@ivnardini">Medium</a> and <a href="https://inardini.substack.com/">Substack</a>.</p>
+  <p>Posts on the Google Developers Blog, the Google Cloud Blog, the Google Developer forums, <a href="https://medium.com/@ivnardini">Medium</a> and <a href="https://inardini.substack.com/">Substack</a>.</p>
 
 {post_list(w_now, "posts") if w_now else nothing_yet("posts")}
 
