@@ -296,13 +296,6 @@
   "tag": "other"
  },
  {
-  "date": "2024-11",
-  "title": "Open Models on Vertex AI with Hugging Face: let’s get started!",
-  "url": "https://discuss.google.dev/t/open-models-on-vertex-ai-with-hugging-face-let-s-get-started/171944",
-  "source": "Google Developer forums",
-  "tag": "other"
- },
- {
   "date": "2024-10",
   "title": "A tour of Vertex AI Model Garden",
   "url": "https://medium.com/google-cloud/a-tour-of-vertex-ai-model-garden-75c6537eba9e",
@@ -329,13 +322,6 @@
   "url": "https://medium.com/google-cloud/vqa-3-can-i-optimize-my-prompt-using-a-custom-metric-e3ca1e6da123",
   "source": "Medium",
   "tag": "other"
- },
- {
-  "date": "2024-10",
-  "title": "3 ways to use the new Multimodal Llama 3.2 on Vertex AI",
-  "url": "https://discuss.google.dev/t/3-ways-to-use-the-new-multimodal-llama-3-2-on-vertex-ai/168709",
-  "source": "Google Developer forums",
-  "tag": "3p"
  },
  {
   "date": "2024-09",
@@ -577,7 +563,7 @@
  },
  {
   "date": "2022-06",
-  "title": "Streamline your models to production with the Vertex AI Model Registry",
+  "title": "Three reasons why I’m excited about Google Cloud Vertex AI Model Registry",
   "url": "https://medium.com/google-cloud/three-reasons-why-im-excited-about-google-cloud-vertex-ai-model-registry-c088e6bbbf3b",
   "source": "Medium",
   "tag": "other"
