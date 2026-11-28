@@ -5,7 +5,8 @@
 
 - content/<page>.html holds each page's text. {{placeholders}} in it are
   filled from the data files (recent posts, Work lists, ...).
-- data/writing.json and data/talks.json list every post and talk.
+- data/writing.json, data/talks.json and data/publications.json list every
+  post, talk, paper and book.
   Current-year items are shown first; older ones go into a collapsible
   Archive at the bottom of Writing and Talks.
 - Header, footer and <head> are shared, so they live only here.
@@ -13,6 +14,7 @@
 Data fields
   writing: date "YYYY-MM", title, url, source, tag (see TAGS)
   talks:   date "YYYY-MM", kind (see KINDS), title, url ("" if none), note
+  publications: date "YYYY-MM", kind (see PUB_KINDS), title, url, note
   optional on both:
     work: one of the Work-page areas (tpu, agents, science, 3p) to list it there
     work_title / work_url: label and link to use on the Work page instead
@@ -31,9 +33,11 @@ ROOT = pathlib.Path(__file__).parent
 YEAR = datetime.date.today().year
 
 PAGES = [("index.html", "Home"), ("work.html", "Work"), ("writing.html", "Writing"),
-         ("talks.html", "Talks"), ("about.html", "About"), ("search.html", "Search")]
+         ("talks.html", "Talks"), ("publications.html", "Publications"), ("about.html", "About"),
+         ("search.html", "Search")]
 TAGS = {"tpu": "TPU", "agents": "Agentic Infra", "science": "AI for science", "3p": "3P models", "other": "Others"}
 KINDS = {"video": "Videos", "podcast": "Podcasts", "course": "Courses", "other": "Others"}
+PUB_KINDS = {"paper": "Papers", "book": "Books"}
 AREAS = ("tpu", "agents", "science", "3p")
 SOCIAL = [  # (label, url, 24x24 icon path); same order in footer and on Home
     ("X", "https://x.com/ivnardini",
@@ -207,6 +211,7 @@ def content_page(filename, fills):
 def main():
     writing = load("writing.json", ("date", "title", "url", "source", "tag"), "tag", TAGS)
     talks = load("talks.json", ("date", "kind", "title", "url", "note"), "kind", KINDS)
+    pubs = load("publications.json", ("date", "kind", "title", "url", "note"), "kind", PUB_KINDS)
     this_year = lambda it: int(it["date"][:4]) == YEAR
     w_now = [p for p in writing if this_year(p)]
     w_old = [p for p in writing if not this_year(p)]
@@ -233,6 +238,17 @@ def main():
 {archive(t_old, "talks, podcasts and courses", talk_sections(t_old, 3, not agent_factory_now))}
 """)
 
+    # Publications: one section per kind (Papers, Books), shown only when it has entries.
+    pub_sections = "\n\n".join(
+        f"  <h2>{label}</h2>\n" + ul([item(p["date"], p["title"], p["url"], p["note"]) for p in pubs if p["kind"] == kind])
+        for kind, label in PUB_KINDS.items() if any(p["kind"] == kind for p in pubs))
+    page("publications.html", "Publications · Ivan Nardini", "Papers and books by Ivan Nardini.", f"""
+  <h1>Publications</h1>
+  <p>Papers and books I've co-authored.</p>
+
+{pub_sections}
+""")
+
     def work_list(area):
         rows = sorted((it for it in writing + talks if it.get("work") == area), key=lambda it: it["date"], reverse=True)
         return ul([item(it["date"], it.get("work_title", it["title"]), it.get("work_url", it["url"])) for it in rows])
@@ -249,8 +265,8 @@ def main():
     for f in ("index.html", "work.html", "about.html", "search.html"):
         content_page(f, fills)
 
-    print(f"Built 6 pages. {YEAR}: {len(w_now)} posts, {len(t_now)} talks. "
-          f"Archive: {len(w_old)} posts, {len(t_old)} talks.")
+    print(f"Built {len(PAGES)} pages. {YEAR}: {len(w_now)} posts, {len(t_now)} talks. "
+          f"Archive: {len(w_old)} posts, {len(t_old)} talks. Publications: {len(pubs)}.")
 
 
 if __name__ == "__main__":

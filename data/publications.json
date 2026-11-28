@@ -1,0 +1,16 @@
+[
+ {
+  "date": "2025-03",
+  "kind": "paper",
+  "title": "Gemma 3 Technical Report",
+  "url": "https://arxiv.org/abs/2503.19786",
+  "note": "arXiv, Gemma Team, co-author"
+ },
+ {
+  "date": "2024-07",
+  "kind": "paper",
+  "title": "Gemma 2: Improving Open Language Models at a Practical Size",
+  "url": "https://arxiv.org/abs/2408.00118",
+  "note": "arXiv, Gemma Team, co-author"
+ }
+]

@@ -45,7 +45,11 @@
     return fetch(url).then(function (r) { if (!r.ok) throw new Error(url + " " + r.status); return r.json(); });
   }
 
-  Promise.all([getJSON("data/writing.json"), getJSON("data/talks.json")]).then(function (res) {
+  var PUB_KINDS = { paper: "Papers", book: "Books" };
+  Promise.all([getJSON("data/writing.json"), getJSON("data/talks.json"), getJSON("data/publications.json")]).then(function (res) {
+    res[2].forEach(function (p) {
+      index.push({ date: p.date, title: p.title, href: p.url, where: "Publications · " + PUB_KINDS[p.kind] + " · " + p.note, extra: p.kind });
+    });
     res[0].forEach(function (p) {
       index.push({ date: p.date, title: p.title, href: p.url, where: "Writing · " + p.source, extra: p.tag });
     });
@@ -73,7 +77,7 @@
       return '<li><span class="d">' + month(it.date) + '</span><span><a href="' + esc(it.href) + '">' + esc(it.title) +
         '</a><span class="where">' + esc(it.where) + "</span></span></li>";
     }).join("");
-    status.textContent = !terms.length ? index.length + " posts and talks. Start typing." :
+    status.textContent = !terms.length ? index.length + " posts, talks and publications. Start typing." :
       hits.length + (hits.length === 1 ? " result" : " results") + " for “" + raw + "”";
     var url = new URL(location.href);
     if (terms.length) url.searchParams.set("q", raw); else url.searchParams.delete("q");
