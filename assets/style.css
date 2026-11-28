@@ -1,0 +1,92 @@
+/* Simple, text-first layout. Sans headings (Space Grotesk), serif body (Source Serif 4).
+   Dark (black) by default; light (ivory) via the header toggle. */
+
+/* ---- Theme */
+:root{
+  --sans:"Space Grotesk",-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --serif:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --bg:#000; --ink:#ececea; --muted:#8e8e8a; --line:#232323; --link-line:#555;
+  color-scheme:dark;
+}
+html[data-theme="light"]{
+  --bg:#faf9f5; --ink:#141413; --muted:#6f6e69; --line:#e5e3da; --link-line:#b8b6ad;
+  color-scheme:light;
+}
+
+/* ---- Base */
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 var(--serif);-webkit-font-smoothing:antialiased}
+.wrap{max-width:660px;margin:0 auto;padding:0 20px}
+a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--link-line);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-color:var(--ink)}
+h1,h2,h3{font-family:var(--sans);line-height:1.25;margin:0;font-weight:500}
+h1{font-size:1.9rem;margin:56px 0 18px;letter-spacing:-.01em}
+h2{font-size:1.15rem;margin:44px 0 12px}
+h2[id]{scroll-margin-top:24px}
+p{margin:0 0 16px}
+.muted,.note{color:var(--muted)}
+p.more{margin-top:12px}
+
+/* ---- Header and footer */
+header.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;padding-top:28px;padding-bottom:18px;border-bottom:1px solid var(--line);font-family:var(--sans);font-size:.95rem}
+header.site .name{font-weight:600;text-decoration:none}
+header.site nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}
+header.site nav a{color:var(--muted);text-decoration:none}
+header.site nav a:hover,header.site nav a[aria-current="page"]{color:var(--ink)}
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin-left:4px;padding:0;background:none;border:1px solid var(--line);border-radius:50%;color:var(--muted);cursor:pointer}
+.theme-toggle:hover{color:var(--ink);border-color:var(--muted)}
+.theme-toggle svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.theme-toggle svg path:only-child{fill:currentColor;stroke:none}
+
+footer.site .wrap{margin-top:64px;padding-top:18px;padding-bottom:40px;border-top:1px solid var(--line);font-family:var(--sans);font-size:.85rem;display:flex;flex-wrap:wrap;gap:6px 18px}
+footer.site a{color:var(--muted)}
+
+/* ---- Lists */
+ul.plain{list-style:none;margin:0;padding:0}
+ul.plain li{display:flex;gap:20px;padding:6px 0}
+ul.plain .d{flex:none;width:84px;color:var(--muted);font-family:var(--sans);font-size:.85em;padding-top:.2em;font-variant-numeric:tabular-nums}
+ul.plain .where{color:var(--muted);font-family:var(--sans);font-size:.8em;margin-left:6px}
+@media (max-width:480px){ul.plain li{flex-direction:column;gap:0;padding:9px 0}}
+ul.bullets{margin:0 0 16px;padding-left:22px}
+ul.bullets li{margin:5px 0}
+
+/* ---- Home: photo and bio on the left, lists on the right */
+body:has(.wrap.home) header.site .wrap,body:has(.wrap.home) footer.site .wrap{max-width:1040px}
+body:has(.wrap.home) header.site .name{display:none}    /* the name is already under the photo */
+body:has(.wrap.home) header.site nav{margin-left:auto}
+.wrap.home{max-width:1040px;display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:72px;align-items:start}
+.intro{margin-top:56px;position:sticky;top:32px}
+.intro h1{font-size:2.8rem;letter-spacing:-.02em;margin:26px 0 14px}
+.side{margin-top:56px}
+.side h2:first-child{margin-top:0}
+.portrait{position:relative;width:100%;max-width:400px;aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--line)}
+/* zoomed toward the face; adjust --zoom / --focus for a different photo */
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--focus,50% 30%);transform:scale(var(--zoom,1.45));transform-origin:var(--focus,50% 30%)}
+.social{display:flex;flex-wrap:wrap;gap:10px 22px;margin:22px 0 8px;font-family:var(--sans);font-size:1.05rem}
+.social a{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.social a:hover{text-decoration:underline}
+.social svg{width:20px;height:20px;fill:currentColor;flex:none}
+@media (max-width:860px){
+  .wrap.home{grid-template-columns:1fr;gap:0;max-width:660px}
+  body:has(.wrap.home) header.site nav{margin-left:0}
+  .intro{position:static}
+  .portrait{max-width:300px}
+  .side{margin-top:8px}
+  .side h2:first-child{margin-top:44px}
+}
+@media (max-width:480px){.intro h1{font-size:2.3rem}}
+
+/* ---- Collapsible archive (Writing and Talks) */
+h3.year{font-weight:500;font-size:.95rem;color:var(--muted);margin:28px 0 6px;letter-spacing:.02em}
+details.archive{margin-top:48px;border-top:1px solid var(--line);padding-top:8px}
+details.archive>summary{cursor:pointer;list-style:none;font-family:var(--sans);font-size:1.15rem;font-weight:500;padding:14px 0;display:flex;align-items:baseline;gap:12px}
+details.archive>summary::-webkit-details-marker{display:none}
+details.archive>summary:before{content:"+";display:inline-block;width:14px;color:var(--muted);font-weight:400}
+details.archive[open]>summary:before{content:"−"}
+details.archive>summary .muted{font-size:.85rem;font-weight:400}
+
+/* ---- Search */
+.search input{width:100%;font:inherit;font-family:var(--sans);font-size:1.05rem;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:6px;padding:10px 14px;outline:none}
+.search input:focus{border-color:var(--muted)}
+#search-status{margin:14px 0 8px;font-family:var(--sans);font-size:.9rem}

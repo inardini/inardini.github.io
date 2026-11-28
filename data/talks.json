@@ -1,0 +1,274 @@
+[
+ {
+  "date": "2026-11",
+  "kind": "video",
+  "title": "How to run and scale JAX on NVIDIA GPUs (Step-by-Step)",
+  "url": "https://youtu.be/1bpRQlLVDjU",
+  "note": "Google Cloud Tech"
+ },
+ {
+  "date": "2026-11",
+  "kind": "video",
+  "title": "JAX on GPU w/ Google Cloud",
+  "url": "https://youtu.be/StEoOVLOIEc",
+  "note": "NVIDIA Developer",
+  "home": false
+ },
+ {
+  "date": "2026-01",
+  "kind": "video",
+  "title": "Building with advanced agent capabilities for Claude on Vertex AI",
+  "url": "https://claude.com/resources/webinars/claude-on-vertex-ai",
+  "note": "Anthropic webinar, with Alex Notov",
+  "work": "3p"
+ },
+ {
+  "date": "2026-10",
+  "kind": "video",
+  "title": "Live Models | Visko × Google LA Tech Week Fireside Chat",
+  "url": "https://www.youtube.com/watch?v=-cbdKlXVogI&t=1055s",
+  "note": "LA Tech Week, fireside chat and demo",
+  "home": false
+ },
+ {
+  "date": "2026-09",
+  "kind": "video",
+  "title": "Get Started With TPU: From Zero to Hero",
+  "url": "https://youtu.be/xIBMJJ0CPqk",
+  "note": "OpenXLA",
+  "work": "tpu"
+ },
+ {
+  "date": "2026-09",
+  "kind": "video",
+  "title": "Evolving the Ray ecosystem for TPUs",
+  "url": "https://youtu.be/mO3u4LUdOeM",
+  "note": "OpenXLA"
+ },
+ {
+  "date": "2026-06",
+  "kind": "video",
+  "title": "Claude on Google Cloud: Monitoring and Securing Agents at Scale",
+  "url": "https://claude.com/resources/webinars/claude-on-google-cloud-monitoring-and-securing-agents-at-scale",
+  "note": "Anthropic webinar, with Roy Arsan",
+  "work": "3p"
+ },
+ {
+  "date": "2026-05",
+  "kind": "video",
+  "title": "Building with Claude on Google Cloud",
+  "url": "https://youtu.be/SqHsS737CeA",
+  "note": "Code w/ Claude, San Francisco",
+  "work": "3p"
+ },
+ {
+  "date": "2026-05",
+  "kind": "video",
+  "title": "Stop building slow AI: Optimizing multi-agent systems for production",
+  "url": "https://youtu.be/ge5cLd8uics",
+  "note": "Google Cloud Tech",
+  "work": "agents"
+ },
+ {
+  "date": "2026-04",
+  "kind": "video",
+  "title": "Ship Code Faster with Claude Code on Vertex AI",
+  "url": "https://claude.com/resources/webinars/ship-code-faster-with-claude-code-on-vertex-ai",
+  "note": "Anthropic webinar, with Roy Arsan"
+ },
+ {
+  "date": "2025-12",
+  "kind": "video",
+  "title": "Serving open models on Vertex AI: The comprehensive developer's guide",
+  "url": "https://youtu.be/yImulinB81w",
+  "note": "Google Cloud Tech"
+ },
+ {
+  "date": "2025-11",
+  "kind": "video",
+  "title": "Introduction to Vertex AI Agent Engine",
+  "url": "https://youtu.be/NrgoZLcY3Kk",
+  "note": "Google Cloud Tech"
+ },
+ {
+  "date": "2025-05",
+  "kind": "video",
+  "title": "Building AI agents with Claude in Google Cloud's Vertex AI",
+  "url": "https://youtu.be/TUysIAtxyrQ",
+  "note": "Code w/ Claude, San Francisco"
+ },
+ {
+  "date": "2025-05",
+  "kind": "video",
+  "title": "Get started with Gemma 3 on Vertex AI",
+  "url": "https://youtu.be/pC2DhFJQocY",
+  "note": "Google for Developers"
+ },
+ {
+  "date": "2025-02",
+  "kind": "video",
+  "title": "How to evaluate your Gen AI models with Vertex AI",
+  "url": "https://youtu.be/4w_uXjGl5Tk",
+  "note": "Google Cloud Tech"
+ },
+ {
+  "date": "2024-05",
+  "kind": "video",
+  "title": "Tune and deploy Gemini with Vertex AI and ground with Cloud databases",
+  "url": "https://youtu.be/2WMPvmbXZvM",
+  "note": "Google I/O"
+ },
+ {
+  "date": "2022-05",
+  "kind": "video",
+  "title": "Learn Vertex AI while building a fraud detection system",
+  "url": "https://youtu.be/5kEhkKfs4TI",
+  "note": "Google I/O"
+ },
+ {
+  "date": "2020-10",
+  "kind": "video",
+  "title": "Operationalize Open Source Models with SAS Open Model Manager",
+  "url": "https://youtu.be/SNRsTYmb19U",
+  "note": "MLOps Meetup #39"
+ },
+ {
+  "date": "2025-11",
+  "kind": "podcast",
+  "title": "Cracking open an open model",
+  "url": "https://youtu.be/7YgUDf_JXN8",
+  "note": "The Agent Factory"
+ },
+ {
+  "date": "2025-10",
+  "kind": "podcast",
+  "title": "Agent evaluation with ADK & Vertex AI",
+  "url": "https://youtu.be/vTjlLiFgFno",
+  "note": "The Agent Factory"
+ },
+ {
+  "date": "2025-09",
+  "kind": "podcast",
+  "title": "Agent payments, can you do my shopping?",
+  "url": "https://youtu.be/T1MtWnEYXM0",
+  "note": "The Agent Factory"
+ },
+ {
+  "date": "2025-08",
+  "kind": "podcast",
+  "title": "Tackling the hardest questions in agent development with Philipp",
+  "url": "https://youtu.be/kPVZQ3ae7-8",
+  "note": "The Agent Factory"
+ },
+ {
+  "date": "2025-08",
+  "kind": "podcast",
+  "title": "Remember me, memory in agents",
+  "url": "https://youtu.be/2yW7aTfjo88",
+  "note": "The Agent Factory"
+ },
+ {
+  "date": "2025-07",
+  "kind": "podcast",
+  "title": "Agents, their frameworks and when to use them",
+  "url": "https://youtu.be/aLYrV61rJG4",
+  "note": "The Agent Factory, episode 1",
+  "work": "agents",
+  "work_title": "The Agent Factory podcast",
+  "work_url": "talks.html#archive"
+ },
+ {
+  "date": "2022-09",
+  "kind": "podcast",
+  "title": "Vertex AI Experiments with Ivan Nardini and Karthik Ramachandran",
+  "url": "https://www.gcppodcast.com/post/episode-320-vertex-ai-experiments-with-ivan-nardini-and-karthik-ramachandran/",
+  "note": "GCP Podcast #320"
+ },
+ {
+  "date": "2022-08",
+  "kind": "podcast",
+  "title": "Vertex Explainable AI with Irina Sigler and Ivan Nardini",
+  "url": "https://www.gcppodcast.com/post/episode-314-vertex-explainable-ai-with-irina-sigler-and-ivan-nardini/",
+  "note": "GCP Podcast #314"
+ },
+ {
+  "date": "2026-07",
+  "kind": "course",
+  "title": "Introduction to TPUs",
+  "url": "",
+  "note": "Guest lesson, Stanford HPC summer course (ME344)",
+  "work": "tpu",
+  "work_title": "Introduction to TPUs, guest lesson at Stanford (ME344)"
+ },
+ {
+  "date": "2026-02",
+  "kind": "course",
+  "title": "A2A: The Agent2Agent Protocol",
+  "url": "https://www.deeplearning.ai/short-courses/a2a-the-agent2agent-protocol/",
+  "note": "DeepLearning.AI, with Holt Skinner and Sandi Besen",
+  "work": "agents"
+ },
+ {
+  "date": "2026-06",
+  "kind": "other",
+  "title": "Building with Claude on Google Cloud",
+  "url": "https://claude.com/code-with-claude/session/tyo-building-with-claude-google-cloud",
+  "note": "Code w/ Claude, Tokyo, with Kaz Sato"
+ },
+ {
+  "date": "2026-04",
+  "kind": "other",
+  "title": "Get real: Agents in the autonomous era",
+  "url": "",
+  "note": "Google Cloud Next, Las Vegas"
+ },
+ {
+  "date": "2025-05",
+  "kind": "other",
+  "title": "Collaborative multi-agent systems with ADK",
+  "url": "",
+  "note": "ODSC East"
+ },
+ {
+  "date": "2025-02",
+  "kind": "other",
+  "title": "Building an enterprise agent application from scratch",
+  "url": "",
+  "note": "DeveloperWeek"
+ },
+ {
+  "date": "2023-11",
+  "kind": "other",
+  "title": "DevFest Pescara",
+  "url": "",
+  "note": ""
+ },
+ {
+  "date": "2023-10",
+  "kind": "other",
+  "title": "Codemotion Milan",
+  "url": "",
+  "note": ""
+ },
+ {
+  "date": "2023-01",
+  "kind": "other",
+  "title": "DevFest Milano",
+  "url": "",
+  "note": ""
+ },
+ {
+  "date": "2022-06",
+  "kind": "other",
+  "title": "Data + AI Summit",
+  "url": "",
+  "note": ""
+ },
+ {
+  "date": "2020-06",
+  "kind": "other",
+  "title": "Operationalize Spark analytics",
+  "url": "",
+  "note": "Spark + AI Summit"
+ }
+]

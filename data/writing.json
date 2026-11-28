@@ -1,0 +1,557 @@
+[
+ {
+  "date": "2026-11",
+  "title": "Agents are sessions, not requests: size GKE node pools for AI agent sessions",
+  "url": "https://developers.googleblog.com/en/agents-are-sessions-not-requests-size-gke-node-pools-for-ai-agent-sessions/",
+  "source": "Google Developers Blog",
+  "tag": "agents",
+  "work": "agents"
+ },
+ {
+  "date": "2026-11",
+  "title": "What is Pathways? Single-controller training for large models",
+  "url": "https://developers.googleblog.com/en/what-is-pathways-single-controller-training-for-large-models/",
+  "source": "Google Developers Blog",
+  "tag": "tpu",
+  "work": "tpu"
+ },
+ {
+  "date": "2026-11",
+  "title": "Building an agent skill optimizer with AlphaEvolve, Harbor and Gemini 4 Argon",
+  "url": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-build-an-agent-skill-optimizer-with-alphaevolve-and-harbor",
+  "source": "Google Cloud Blog",
+  "tag": "science",
+  "work": "science"
+ },
+ {
+  "date": "2026-09",
+  "title": "Running the WeatherNext 2 demo on a Cloud TPU VM",
+  "url": "https://github.com/google-deepmind/weathernext/blob/main/docs/weathernext2/wn2_demo_on_cloud_tpu.md",
+  "source": "GitHub guide",
+  "tag": "science",
+  "work": "science"
+ },
+ {
+  "date": "2026-07",
+  "title": "Run Ray on TPU, Part 2: Ray AI libraries",
+  "url": "https://developers.googleblog.com/en/run-ray-on-tpu-part-2-ray-ai-libraries/",
+  "source": "Google Developers Blog",
+  "tag": "tpu"
+ },
+ {
+  "date": "2026-07",
+  "title": "Run Ray on TPU, Part 1: The foundations",
+  "url": "https://developers.googleblog.com/en/run-ray-on-tpu-part-1-the-foundations/",
+  "source": "Google Developers Blog",
+  "tag": "tpu",
+  "work": "tpu"
+ },
+ {
+  "date": "2026-07",
+  "title": "Claude at scale on Google Cloud: Frontier AI, built for enterprise production",
+  "url": "https://cloud.google.com/blog/products/ai-machine-learning/claude-at-scale-on-google-cloud-frontier-ai-built-for-enterprise-production",
+  "source": "Google Cloud Blog",
+  "tag": "3p",
+  "work": "3p"
+ },
+ {
+  "date": "2026-07",
+  "title": "We terminated a TPU mid-training and it recovered in seconds: Introduction to elastic training with MaxText",
+  "url": "https://developers.googleblog.com/en/we-terminated-a-tpu-mid-training-and-it-recovered-in-seconds-introduction-to-elastic-training-with-maxtext/",
+  "source": "Google Developers Blog",
+  "tag": "tpu",
+  "work": "tpu"
+ },
+ {
+  "date": "2026-07",
+  "title": "Get started with the Claude apps gateway for Google Cloud",
+  "url": "https://cloud.google.com/blog/topics/developers-practitioners/announcing-claude-apps-gateway-for-google-cloud",
+  "source": "Google Cloud Blog",
+  "tag": "3p",
+  "work": "3p"
+ },
+ {
+  "date": "2025-12",
+  "title": "USE or BUILD",
+  "url": "https://inardini.substack.com/p/use-or-build",
+  "source": "Substack",
+  "tag": "other"
+ },
+ {
+  "date": "2025-11",
+  "title": "Agent Factory Recap: Cracking Open an Open Model",
+  "url": "https://cloud.google.com/blog/topics/developers-practitioners/agent-factory-recap-cracking-open-an-open-model",
+  "source": "Google Cloud Blog",
+  "tag": "other"
+ },
+ {
+  "date": "2025-07",
+  "title": "Evaluating Agents with ADK, Part 1: The development loop with the ADK Web UI",
+  "url": "https://medium.com/google-cloud/evaluating-agents-with-adk-part-1-the-development-loop-with-the-adk-web-ui-7822b592498a",
+  "source": "Medium",
+  "tag": "agents"
+ },
+ {
+  "date": "2025-07",
+  "title": "Build with more flexibility: New open models arrive in the Vertex AI Model Garden",
+  "url": "https://cloud.google.com/blog/products/ai-machine-learning/deepseek-r1-is-available-for-everyone-in-vertex-ai-model-garden",
+  "source": "Google Cloud Blog",
+  "tag": "3p"
+ },
+ {
+  "date": "2025-07",
+  "title": "From Open Model to Agent: Deploying Qwen3 ADK agent on Vertex AI Agent Engine",
+  "url": "https://medium.com/google-cloud/from-open-model-to-agent-deploying-qwen3-adk-agent-on-vertex-ai-agent-engine-400d6c58381f",
+  "source": "Medium",
+  "tag": "agents"
+ },
+ {
+  "date": "2025-06",
+  "title": "How good is your AI? Gen AI evaluation at every stage, explained",
+  "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-to-evaluate-your-gen-ai-at-every-stage",
+  "source": "Google Cloud Blog",
+  "tag": "other"
+ },
+ {
+  "date": "2025-05",
+  "title": "Announcing new Vertex AI Prediction Dedicated Endpoints",
+  "url": "https://cloud.google.com/blog/products/ai-machine-learning/reliable-ai-with-vertex-ai-prediction-dedicated-endpoints",
+  "source": "Google Cloud Blog",
+  "tag": "other"
+ },
+ {
+  "date": "2025-04",
+  "title": "Announcing the general availability of Llama 4 as MaaS on Vertex AI",
+  "url": "https://developers.googleblog.com/en/llama-4-ga-maas-vertex-ai/",
+  "source": "Google Developers Blog",
+  "tag": "3p",
+  "work": "3p"
+ },
+ {
+  "date": "2025-03",
+  "title": "Introducing the new Vertex AI Model Garden CLI and SDK",
+  "url": "https://medium.com/google-cloud/introducing-the-new-vertex-ai-model-garden-cli-and-sdk-4ce70a45e44e",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2025-03",
+  "title": "Announcing Gemma 3 on Vertex AI",
+  "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-gemma-3-on-vertex-ai",
+  "source": "Google Cloud Blog",
+  "tag": "other"
+ },
+ {
+  "date": "2025-01",
+  "title": "Introducing agent evaluation in Vertex AI Gen AI evaluation service",
+  "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-agent-evaluation-in-vertex-ai-gen-ai-evaluation-service",
+  "source": "Google Cloud Blog",
+  "tag": "agents"
+ },
+ {
+  "date": "2025-01",
+  "title": "Hey Ollama, how about running on Vertex AI?",
+  "url": "https://medium.com/google-cloud/hey-ollama-how-about-running-on-vertex-ai-03cded7bfd0b",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2025-01",
+  "title": "Open Models on Vertex AI with Hugging Face: Serving multiple LoRA Adapters on Vertex AI",
+  "url": "https://medium.com/google-cloud/open-models-on-vertex-ai-with-hugging-face-serving-multiple-lora-adapters-on-vertex-ai-e3ceae7b717c",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2024-12",
+  "title": "VQA #6 : Is it possible to optimize long prompts with Vertex AI Prompt Optimizer?",
+  "url": "https://medium.com/google-cloud/vqa-6-is-it-possible-to-optimize-long-prompts-with-vertex-ai-prompt-optimizer-52ce6de14692",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2024-12",
+  "title": "Open Models on Vertex AI with Hugging Face: Custom handlers",
+  "url": "https://medium.com/google-cloud/open-models-on-vertex-ai-with-hugging-face-custom-handlers-70547f52ea57",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2024-11",
+  "title": "VQA #5 : Can I use Vertex AI Prompt Optimizer for tool calling prompt optimization?",
+  "url": "https://medium.com/google-cloud/vqa-5-can-i-use-vertex-ai-prompt-optimizer-for-tool-calling-prompt-optimization-2b35b2fe3447",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2024-10",
+  "title": "A tour of Vertex AI Model Garden",
+  "url": "https://medium.com/google-cloud/a-tour-of-vertex-ai-model-garden-75c6537eba9e",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2024-10",
+  "title": "Open Models on Vertex AI with Hugging Face: Let’s get started!",
+  "url": "https://medium.com/google-cloud/open-models-on-vertex-ai-with-hugging-face-lets-get-started-b6bbc750e734",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2024-10",
+  "title": "Transcribe everything everywhere all at once with Chirp 2",
+  "url": "https://medium.com/google-cloud/transcribe-everything-everywhere-all-at-once-with-chirp-2-615ac362947d",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2024-10",
+  "title": "VQA #4: How can I optimize my prompt using custom metrics?",
+  "url": "https://medium.com/google-cloud/vqa-3-can-i-optimize-my-prompt-using-a-custom-metric-e3ca1e6da123",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2024-09",
+  "title": "Announcing Public Preview of Vertex AI Prompt Optimizer",
+  "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-vertex-ai-prompt-optimizer",
+  "source": "Google Cloud Blog",
+  "tag": "other"
+ },
+ {
+  "date": "2024-09",
+  "title": "Enhance your prompts with Vertex AI Prompt Optimizer",
+  "url": "https://developers.googleblog.com/en/enhance-your-prompts-with-vertex-ai-prompt-optimizer/",
+  "source": "Google Developers Blog",
+  "tag": "other"
+ },
+ {
+  "date": "2024-09",
+  "title": "3 Ways to use Multimodal Llama 3.2 on Vertex AI",
+  "url": "https://medium.com/google-cloud/3-ways-to-use-multimodal-llama-3-2-on-vertex-ai-5727e1d8e9d5",
+  "source": "Medium",
+  "tag": "3p"
+ },
+ {
+  "date": "2024-08",
+  "title": "Ray got new friends: Orchestrating Ray-based ML pipeline on Vertex AI",
+  "url": "https://medium.com/google-cloud/ray-got-new-friends-orchestrating-ray-based-ml-pipeline-on-vertex-ai-5f243eaf2947",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2024-08",
+  "title": "VQA #3: How to evaluate generated answers from RAG at scale on Vertex AI?",
+  "url": "https://medium.com/google-cloud/vqa-3-how-to-evaluate-generated-answers-from-rag-at-scale-on-vertex-ai-70bc397cb33d",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2024-07",
+  "title": "Get started with Gemma on Ray on Vertex AI",
+  "url": "https://developers.googleblog.com/en/get-started-with-gemma-on-ray-on-vertex-ai/",
+  "source": "Google Developers Blog",
+  "tag": "other"
+ },
+ {
+  "date": "2024-07",
+  "title": "How to evaluate the impact of LLMs on business outcomes",
+  "url": "https://cloud.google.com/blog/products/ai-machine-learning/evaluating-large-language-models-in-business",
+  "source": "Google Cloud Blog",
+  "tag": "other"
+ },
+ {
+  "date": "2024-07",
+  "title": "Whisper Goes Wall Street: Serving Speech-to-Text with Ray Serve and Cloud Run — Part II",
+  "url": "https://medium.com/google-cloud/whisper-goes-wall-street-serving-speech-to-text-with-ray-serve-and-cloud-run-part-ii-646a1f45a35e",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2024-07",
+  "title": "The Chronicles of Llama: The new Llama 3.1 405b on Vertex AI!",
+  "url": "https://medium.com/google-cloud/the-chronicles-of-llama-the-new-llama-405b-on-vertex-ai-876e2bbfc51f",
+  "source": "Medium",
+  "tag": "3p"
+ },
+ {
+  "date": "2024-07",
+  "title": "VAQ #2— How to evaluate LLMs with custom criteria using Vertex AI AutoSxS",
+  "url": "https://medium.com/google-cloud/vaq-2-how-to-evaluate-llms-with-custom-criteria-using-vertex-ai-autosxs-531b736472dc",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2024-06",
+  "title": "Get to know Vertex AI Model Monitoring",
+  "url": "https://cloud.google.com/blog/products/ai-machine-learning/get-to-know-vertex-ai-model-monitoring",
+  "source": "Google Cloud Blog",
+  "tag": "other"
+ },
+ {
+  "date": "2024-06",
+  "title": "Whisper Goes to Wall Street: Scaling Speech-to-Text with Ray on Vertex AI — Part I",
+  "url": "https://medium.com/google-cloud/whisper-goes-to-wall-street-scaling-speech-to-text-with-ray-on-vertex-ai-part-i-04c8ceb180c0",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2024-05",
+  "title": "Announcing general availability of Ray on Vertex AI",
+  "url": "https://cloud.google.com/blog/products/ai-machine-learning/ray-on-vertex-ai",
+  "source": "Google Cloud Blog",
+  "tag": "other"
+ },
+ {
+  "date": "2024-04",
+  "title": "Level Up your RAG: Tuning Embeddings on Vertex AI",
+  "url": "https://medium.com/google-cloud/level-up-your-rag-tuning-embeddings-on-vertex-ai-901bb7f65bd0",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2024-02",
+  "title": "Beyond recall: Evaluating Gemini with Vertex AI Auto SxS",
+  "url": "https://medium.com/google-cloud/beyond-recall-evaluating-gemini-with-vertex-ai-auto-sxs-a265070105c9",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2024-01",
+  "title": "Deploy, Don’t Delay: Streamlining model deployment with Vertex AI Deployer",
+  "url": "https://medium.com/google-cloud/deploy-dont-delay-streamlining-model-deployment-with-vertex-ai-deployer-e43e918ab42e",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2024-01",
+  "title": "Is it Pop or Rock? Classify songs with Hugging Face 🤗 and Ray on Vertex AI",
+  "url": "https://medium.com/google-cloud/is-it-pop-or-rock-classify-songs-with-hugging-face-and-ray-on-vertex-ai-34b3ef1175f8",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2023-12",
+  "title": "Scale AI on Ray on Vertex AI: Let’s get it started",
+  "url": "https://medium.com/google-cloud/ray-on-vertex-ai-lets-get-it-started-7a9f8360ea25",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2023-08",
+  "title": "Seeing is explaining. How Example-Based Explanations help improving a car damage classifier",
+  "url": "https://medium.com/google-cloud/seeing-is-explaining-how-example-based-explanations-help-improving-a-car-damage-classifier-adc113d7cd09",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2023-08",
+  "title": "The Science of Architectural Design: How Foundational Models can help to group building styles",
+  "url": "https://medium.com/google-cloud/the-science-of-architectural-design-how-foundational-models-can-help-to-group-building-styles-e5bb68b5b261",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2023-07",
+  "title": "Summarize Audio Like a Maestro with Langchain, Chirp, PaLM2 on Vertex AI",
+  "url": "https://medium.com/google-cloud/summarize-audio-like-a-maestro-with-langchain-chirp-palm2-on-vertex-ai-31beeb2ba667",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2023-06",
+  "title": "Getting started with Chirp, the Google’s Universal Speech Model (USM) on Vertex AI",
+  "url": "https://medium.com/google-cloud/getting-started-with-chirp-the-googles-universal-speech-model-usm-on-vertex-ai-f54edaf4da93",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2023-05",
+  "title": "Can I explain a text model with Vertex AI? Yes, you can!",
+  "url": "https://medium.com/google-cloud/can-i-explain-a-text-model-with-vertex-ai-yes-you-can-1326f0265f09",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2023-05",
+  "title": "Vertex AI Experiments and Training: Better integration",
+  "url": "https://medium.com/google-cloud/vertex-ai-experiments-and-training-better-integration-39f86d40597a",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2023-04",
+  "title": "How you can automate ML experiment tracking with Vertex AI Experiments autologging",
+  "url": "https://cloud.google.com/blog/products/ai-machine-learning/effortless-tracking-of-your-vertex-ai-model-training",
+  "source": "Google Cloud Blog",
+  "tag": "other"
+ },
+ {
+  "date": "2023-02",
+  "title": "Streamline Model Deployment on Vertex AI using ONNX",
+  "url": "https://medium.com/google-cloud/streamline-model-deployment-on-vertex-ai-using-onnx-65f29786d2d0",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2023-01",
+  "title": "Build responsible models with Model Cards and Vertex AI pipelines",
+  "url": "https://medium.com/google-cloud/build-responsible-models-with-model-cards-and-vertex-ai-pipelines-8cbf451e7632",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2023-01",
+  "title": "How to run PyTorch ML workflows on Vertex AI using TorchX?",
+  "url": "https://medium.com/google-cloud/how-to-run-pytorch-ml-workflows-on-vertex-ai-using-torchx-bd8d8ba3d8bd",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2022-12",
+  "title": "Improving model quality at scale with Vertex AI Model Evaluation",
+  "url": "https://cloud.google.com/blog/topics/developers-practitioners/improving-model-quality-scale-vertex-ai-model-evaluation",
+  "source": "Google Cloud Blog",
+  "tag": "other"
+ },
+ {
+  "date": "2022-12",
+  "title": "VAQ #1: How do you use Feature Store in the MLOps process on Vertex AI?",
+  "url": "https://medium.com/google-cloud/how-do-you-use-feature-store-in-the-mlops-process-on-vertex-ai-802ddca2cac4",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2022-10",
+  "title": "Streamline your models to production with the Vertex AI Model Registry",
+  "url": "https://cloud.google.com/blog/products/ai-machine-learning/vertex-ai-model-registry",
+  "source": "Google Cloud Blog",
+  "tag": "other"
+ },
+ {
+  "date": "2022-09",
+  "title": "Continuous training with BigQuery ML and Vertex AI",
+  "url": "https://medium.com/google-cloud/continuous-training-with-bigquery-ml-and-vertex-ai-d43330b6f3ed",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2022-07",
+  "title": "New 20+ pipeline operators for BQML",
+  "url": "https://cloud.google.com/blog/topics/developers-practitioners/new-20-pipeline-operators-bqml",
+  "source": "Google Cloud Blog",
+  "tag": "other"
+ },
+ {
+  "date": "2022-07",
+  "title": "Track, compare, manage experiments with Vertex AI Experiments",
+  "url": "https://cloud.google.com/blog/topics/developers-practitioners/track-compare-manage-experiments-vertex-ai-experiments",
+  "source": "Google Cloud Blog",
+  "tag": "other"
+ },
+ {
+  "date": "2022-06",
+  "title": "Streamline your models to production with the Vertex AI Model Registry",
+  "url": "https://medium.com/google-cloud/three-reasons-why-im-excited-about-google-cloud-vertex-ai-model-registry-c088e6bbbf3b",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2022-04",
+  "title": "Serving a Spark ML model on Vertex AI using a CI/CD Pipeline with Cloud Build and Cloud Function",
+  "url": "https://medium.com/google-cloud/serving-a-spark-ml-model-on-vertex-ai-using-a-ci-cd-pipeline-with-cloud-build-and-cloud-function-e659e00dc7c4",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2021-12",
+  "title": "Migrate Kedro Pipeline on Vertex AI",
+  "url": "https://medium.com/google-cloud/migrate-kedro-pipeline-on-vertex-ai-fa3f2c6f7aad",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2021-11",
+  "title": "Boost up a Helpdesk Chatbot with Dialogflow CX, TFX and Vertex AI",
+  "url": "https://medium.com/google-cloud/boost-up-a-helpdesk-chatbot-with-dialogflow-cx-tfx-and-vertex-ai-4999c26eef13",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2021-09",
+  "title": "Sparkling Vertex AI Pipelines",
+  "url": "https://medium.com/google-cloud/sparkling-vertex-ai-pipeline-cfe6e19334f7",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2021-04",
+  "title": "Engineering Lab #1 — TEAM 1: A MLOps Tale about operationalising MLFlow and PyTorch",
+  "url": "https://medium.com/mlops-community/engineering-lab-1-team-1-a-mlops-tale-about-operationalising-mlflow-and-pytorch-62193b55dc19",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2021-03",
+  "title": "Engineering Lab #1 — TEAM 3: “When PyTorch meets MLFlow” for Review Classification",
+  "url": "https://medium.com/mlops-community/engineering-lab-1-team-3-when-pytorch-meets-mlflow-for-review-classification-1971f8d5336e",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2021-02",
+  "title": "The MLOps Community’s Engineering Labs",
+  "url": "https://medium.com/mlops-community/the-mlops-communitys-engineering-labs-a11f5689d1b3",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2020-10",
+  "title": "Che cosa hanno in comune data science e psicologia?",
+  "url": "https://blogs.sas.com/content/hiddeninsights/2020/10/20/che-cosa-hanno-in-comune-data-science-e-psicologia/",
+  "source": "SAS Blog",
+  "tag": "other"
+ },
+ {
+  "date": "2020-10",
+  "title": "MLOps Lab #3 : Continuous Delivery a TensorFlow Model on Red Hat® OpenShift (OKD) with SAS® Model Manager",
+  "url": "https://medium.com/mlops-community/mlops-lab-3-continuous-delivery-a-tensorflow-model-on-red-hat-openshift-okd-with-sas-model-94591e0d0fba",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2020-08",
+  "title": "Back to the Machine Learning fundamentals: How to write Pipeline for Model deployment (Part 3/3)",
+  "url": "https://medium.com/@ivnardini/back-to-the-machine-learning-fundamentals-how-to-write-code-for-model-deployment-part-3-3-fb85102bebb2",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2020-07",
+  "title": "Back to the Machine Learning fundamentals: How to write Pipeline for Model deployment (Part 2/3)",
+  "url": "https://medium.com/@ivnardini/back-to-the-machine-learning-fundamentals-how-to-write-code-for-model-deployment-part-2-3-9632d5a43f98",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2020-07",
+  "title": "Back to the Machine Learning fundamentals: How to write Pipeline for Model deployment (Part 1/3)",
+  "url": "https://medium.com/@ivnardini/back-to-the-machine-learning-fundamentals-how-to-write-code-for-model-deployment-part-1-3-4b05deda1cd1",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2020-06",
+  "title": "MLOps Lab #2 : Deploy a Recommendation System as Hosted Interactive Web Service on AWS",
+  "url": "https://medium.com/@ivnardini/mlops-series-2-deploy-a-recommendation-system-as-hosted-interactive-web-service-on-aws-75a41fc33b9e",
+  "source": "Medium",
+  "tag": "other"
+ },
+ {
+  "date": "2020-05",
+  "title": "MLOps Lab #1 : Batch scoring with Mlflow Model (Mleap flavor) on Google Cloud Platform",
+  "url": "https://medium.com/@ivnardini/deploying-machine-learning-models-1-mleap-flavor-model-to-google-cloud-platform-f9808eadf7a5",
+  "source": "Medium",
+  "tag": "other"
+ }
+]
